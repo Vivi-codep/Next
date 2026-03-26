@@ -1,4 +1,5 @@
 import MiddleNav from "./MiddleNav";
+import BottomNav from "./BottomNav"
 
 export default function NavBar(){
     return(
@@ -6,6 +7,7 @@ export default function NavBar(){
         <header className="w-full">
           
                <MiddleNav/>
+               <BottomNav/>
           
         </header>
         </>
