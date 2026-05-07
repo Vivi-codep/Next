@@ -1,16 +1,15 @@
-import MiddleNav from "./MiddleNav";
-import BottomNav from "./BottomNav"
+import MiddleNav from './MiddleNav';
+import BottomNav from './BottomNav';
 
-export default function NavBar(){
-    return(
-        <>
-        <header className="w-full">
-          
-               <MiddleNav/>
-               <BottomNav/>
-          
-        </header>
-        </>
-    )
+export default function NavBar() {
+  return (
+    <>
+      <header className='w-full'>
+        <div className='hidden lg:block'>
+          <MiddleNav />
+        </div>
+        <BottomNav />
+      </header>
+    </>
+  );
 }
-
