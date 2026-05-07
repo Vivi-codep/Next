@@ -18,8 +18,9 @@ const navLinks: NavLink[] = [
     label: 'Produtos',
     href: '/',
     dropdown: [
-      { label: 'Roupas', href: '/roupas' },
-      { label: 'Acessórios', href: '/acessorios' },
+      { label: 'Pães', href: '/paes' },
+      { label: 'Doces', href: '/doces' },
+      { label: 'Bebidas', href: '/bebidas' },
     ],
   },
   { label: 'Fale Conosco', href: '/' },
@@ -66,7 +67,7 @@ export default function BottomNav() {
           href='/'
           className='font-audiowide text-3xl font-bold text-black lg:hidden'
         >
-          Mari<span className='text-[var(--second)]'>Chique</span>
+          Granovic<span className='text-[var(--second)]'>Padaria</span>
         </Link>
 
         {/* Logo desktop quando fixar */}
@@ -76,7 +77,7 @@ export default function BottomNav() {
             isFixed ? 'hidden lg:block' : 'hidden'
           }`}
         >
-          Mari<span className='text-[var(--second)]'>Chique</span>
+          Granovic<span className='text-[var(--second)]'>Padaria</span>
         </Link>
 
         {/* Menu desktop centralizado */}

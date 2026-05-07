@@ -1,9 +1,9 @@
-import Image from "next/image";
+import Hero from "@/app/UI-Components/Hero/page";
 
-export default function Home() {
-  return (
- <>
- 
- </>
-  );
+export default function Index(){
+    return(
+        <div>
+            <Hero />
+        </div>
+    )
 }
