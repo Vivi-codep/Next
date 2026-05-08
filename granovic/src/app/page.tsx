@@ -1,9 +1,9 @@
-import Hero from "@/app/UI-Components/Hero/page";
+import Index from '@/app/UI-Components/Index';
 
-export default function Index(){
-    return(
-        <div>
-            <Hero />
-        </div>
-    )
+export default function Home() {
+  return (
+    <div>
+      <Index />
+    </div>
+  );
 }

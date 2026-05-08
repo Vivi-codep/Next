@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Pão Artesanal",
+    "image": "/pao.jpg",
+    "price": "R$29,90",
+    "off": "10% off",
+    "cate": "Pães"
+  },
+  {
+    "id": 2,
+    "title": "Croissant Artesanal",
+    "image": "/croassaint.jpg",
+    "price": "R$16,50",
+    "off": "15% off",
+    "cate": "Pães"
+  },
+  {
+    "id": 3,
+    "title": "Sonho com Creme",
+    "image": "/sonho.jpg",
+    "price": "R$14,90",
+    "off": "20% off",
+    "cate": "Doces"
+  },
+  {
+    "id": 4,
+    "title": "Pão de Queijo Mineiro",
+    "image": "/paodequeijo.jpg",
+    "price": "R$18,90",
+    "off": "10% off",
+    "cate": "Pães"
+  },
+  {
+    "id": 5,
+    "title": "Torta de Limão",
+    "image": "/limao.jpg",
+    "price": "R$22,90",
+    "off": "15% off",
+    "cate": "Doces"
+  },
+  {
+    "id": 6,
+    "title": "Café Cappuccino Cremoso",
+    "image": "/cappuccino.jpg",
+    "price": "R$13,50",
+    "off": "5% off",
+    "cate": "Bebidas"
+  },
+  {
+    "id": 7,
+    "title": "Brownie",
+    "image": "/brownie.jpg",
+    "price": "R$24,90",
+    "off": "20% off",
+    "cate": "Doces"
+  },
+  {
+    "id": 8,
+    "title": "Suco Natural de Laranja",
+    "image": "/laranja.jpg",
+    "price": "R$11,90",
+    "off": "5% off",
+    "cate": "Bebidas"
+  },
+  {
+    "id": 9,
+    "title": "Donuts de Framboesa",
+    "image": "/donut.jpg",
+    "price": "R$9,90",
+    "off": "10% off",
+    "cate": "Doces"
+  },
+  {
+    "id": 10,
+    "title": "Chocolate Quente Cremoso",
+    "image": "/chocolate.jpg",
+    "price": "R$15,90",
+    "off": "15% off",
+    "cate": "Bebidas"
+  },
+  {
+    "id": 11,
+    "title": "Pão Integral Artesanal",
+    "image": "/integral.jpg",
+    "price": "R$19,90",
+    "off": "10% off",
+    "cate": "Pães"
+  },
+  {
+    "id": 12,
+    "title": "Cheesecake de Frutas Vermelhas",
+    "image": "/cheesecake.jpg",
+    "price": "R$26,90",
+    "off": "20% off",
+    "cate": "Doces"
+  }
+]
